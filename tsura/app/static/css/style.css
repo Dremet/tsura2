@@ -591,8 +591,6 @@ body>.container-fluid {
 .turbohud-member h3 .fi { margin-left: .35rem; font-size: 1.3rem; }
 .turbohud-member h4 { margin: 1.25rem 0 .25rem; font-size: 1.1rem; font-weight: 700; }
 .turbohud-role { margin-bottom: .75rem; color: var(--hud-cyan); font-weight: 700; }
-.turbohud-traits { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.1rem; padding: 0; list-style: none; }
-.turbohud .turbohud-traits li { margin: 0; padding: .15rem .75rem; border: 1px solid #ff00c8; border-radius: 1rem; font-size: .9rem; }
 .turbohud-beside { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); align-items: center; gap: 1.5rem 2rem; }
 .turbohud-collage, .turbohud-rows > div { display: flex; gap: .6rem; }
 .turbohud-rows { display: flex; flex: 1.055 1 0; flex-direction: column; gap: .6rem; }

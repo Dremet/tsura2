@@ -1,5 +1,39 @@
 [
   {
+    "version": "2026.12.26",
+    "date": "December 26, 2026",
+    "changes": [
+      {
+        "title": "New car classes",
+        "text": "SBF for the Skip Barber Formula, and G86 for the Toyota GT86 and GR86. G86 takes the place of GT8 and GR8."
+      },
+      {
+        "title": "Rare errors and crashes",
+        "text": "TurboHUD's own window could now and then show an error or crash. The cause is fixed."
+      },
+      {
+        "title": "Rumble after long straights",
+        "text": "Curbs and terrain rumble as before, and a straight itself does not. But after a long time on the throttle without much steering, the next curb or terrain could stay without rumble. That is fixed. If it still cuts off now and then, send me your log right after: it now says why."
+      },
+      {
+        "title": "Delta bar",
+        "text": "It keeps the height you gave it when you change the style of another section. Try Cockpit or Minimal on it and it goes back to its old height when you pick another style."
+      },
+      {
+        "title": "Changing the global style",
+        "text": "Picking another style in a race no longer brings up your arena sections. Races and arena events each keep their own layout in every style, and a style you have not used yet starts with the sections you have on now."
+      },
+      {
+        "title": "Track map on tracks with a teleport",
+        "text": "The map is now learnt on these tracks too, instead of starting again every lap. The road has a gap at the teleport, so it does not look like you can drive there."
+      },
+      {
+        "title": "Rumble on the Mac",
+        "text": "It should no longer go away after you change the HUD. If it still does, send me your log."
+      }
+    ]
+  },
+  {
     "version": "2026.12.24.3",
     "date": "December 24, 2026",
     "changes": [

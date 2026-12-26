@@ -3,9 +3,6 @@
 {% block title %}TSURA | TurboHUD contributors{% endblock %}
 {% block content %}
 {% macro flag(code, country) %}<span class="fi fi-{{ code }}" role="img" aria-label="{{ country }}" title="{{ country }}"></span>{% endmacro %}
-{% macro traits(words) %}
-<ul class="turbohud-traits">{% for word in words %}<li>{{ word }}</li>{% endfor %}</ul>
-{% endmacro %}
 {# People as (name, countries as (code, name), their channel as (twitch or youtube, address) or none) #}
 {% macro names(people) %}
 <ul class="turbohud-names">
@@ -31,7 +28,6 @@
     <article class="turbohud-member">
         <h3>Juanen {{ flag("es", "Spain") }}</h3>
         <p class="turbohud-role">Chief Mac Tester &amp; Night Shift</p>
-        {{ traits(["Passionate", "Honest", "Direct", "Full of ideas"]) }}
         <div class="turbohud-story">
             <p>If TurboHUD feels at home on a Mac, that is largely thanks to Juanen. He has tested it on macOS since the early
             versions, and he tells you straight what works and what doesn't. That is exactly what a project like this needs.</p>
@@ -66,7 +62,6 @@
         <div>
             <h3>Dremet {{ flag("de", "Germany") }}</h3>
             <p class="turbohud-role">Two-System Tester &amp; Track Owner</p>
-            {{ traits(["No nonsense", "Methodical", "Rational", "Spontaneous", "Down to earth"]) }}
             <p>Dremet tests on both Windows and macOS, which is worth gold when something works on one and not on the other.
             His feedback is direct and thought through, and it comes with design ideas and suggestions.</p>
             <p>He also runs tsura.org, and it was his idea to give TurboHUD a home here. Not everyone hands you the keys to a
@@ -80,11 +75,10 @@
     <h2 id="trackside">The trackside crew</h2>
     <p>These drivers used TurboHUD where it counts: in live events and on stream. Their feedback, their reactions in the
     moment and their ideas made it easier and nicer to use.</p>
-    {{ traits(["Honest", "Passionate"]) }}
     {{ names([
         ("Igiava", [("ru", "Russia")], ("twitch", "https://www.twitch.tv/igiava")),
         ("McVizn", [("de", "Germany")], ("twitch", "https://www.twitch.tv/mcvizn")),
-        ("Shyguy1001", [("au", "Australia")], none),
+        ("Shyguy1001", [("no", "Norway"), ("gb", "Great Britain")], none),
         ("Stealth", [("br", "Brazil"), ("pt", "Portugal")], none),
         ("Whiplash", [("ba", "Bosnia and Herzegovina")], none),
     ]) }}
